@@ -1,0 +1,65 @@
+{
+  "topics": {
+    "直播间": {
+      "total": 156,
+      "core_content": "用户主要讨论直播间的状态、互动、技术问题以及对主播的评价，部分评论表达了对直播间活动的期待和参与感。",
+      "representative": "لقد استمتعت جدا بالبث"
+    },
+    "商品/折扣/福利": {
+      "total": 412,
+      "core_content": "评论集中在商品折扣、福利活动、支付方式、优惠券使用、价格变化和对活动真实性的质疑，用户普遍关注如何获得更高的折扣和优惠。",
+      "representative": "600 UC مقابل 1 دولار! فقط فيزا/ماستركارد"
+    },
+    "福袋/中奖/奖品": {
+      "total": 87,
+      "core_content": "用户讨论中奖、福袋、奖品发放、中奖方式及中奖后的兑换流程，部分评论表达了对奖品的期待和中奖后的喜悦。",
+      "representative": "اربح بطاقة أمازون بقيمة 25 دولارًا، قسائم ونقاط VIP"
+    },
+    "Midasbuy/Midas": {
+      "total": 34,
+      "core_content": "评论涉及Midasbuy平台的使用体验、支付流程、活动评价及对Midasbuy的赞美或吐槽。",
+      "representative": "Pay safe.fast and fun at midasbuy"
+    },
+    "主播/数字人": {
+      "total": 61,
+      "core_content": "用户对主播、数字人、AI歌声、互动表现进行评价，部分评论涉及主播的声音、互动风格及是否为AI。",
+      "representative": "هذي هيه تغني لو ai"
+    },
+    "游戏": {
+      "total": 143,
+      "core_content": "评论主要围绕游戏体验、账号、游戏内道具、充值、获奖、游戏评价等内容，用户表达了对游戏的热爱和参与感。",
+      "representative": "Hello pubg mobile it's a nice game"
+    }
+  },
+  "high_frequency_words": {
+    "discount": 56,
+    "offer": 32,
+    "UC": 49,
+    "Midasbuy": 13,
+    "coupon": 17,
+    "Amazon": 14,
+    "broadcast": 21,
+    "prize": 10,
+    "winner": 8,
+    "code": 19,
+    "payment": 12,
+    "gift": 15,
+    "shadda": 23,
+    "price": 11,
+    "buy": 10,
+    "mastercard": 18,
+    "visa": 15,
+    "event": 9,
+    "live": 13,
+    "beautiful": 8,
+    "amazing": 7,
+    "Mira": 16,
+    "game": 22,
+    "PUBG": 18,
+    "comment": 7,
+    "broadcasting": 6,
+    "party": 6,
+    "reward": 9,
+    "free": 7
+  }
+}

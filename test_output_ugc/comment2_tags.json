@@ -1,0 +1,43 @@
+{
+  "topics": {
+    "直播间": {
+      "total": 38,
+      "core_content": "评论主要为打招呼、互动、表达参与直播间的意愿，包含大量问候语和交流用语。",
+      "representative": "هلا"
+    },
+    "商品/折扣/福利": {
+      "total": 143,
+      "core_content": "评论集中讨论600 UC 仅需1美元的优惠活动，用户关注折扣、充值方式及如何获得福利。",
+      "representative": "600 UC مقابل 1 دولار! فقط فيزا/ماستركارد"
+    },
+    "福袋/中奖/奖品": {
+      "total": 0,
+      "core_content": "none",
+      "representative": "none"
+    },
+    "Midasbuy/Midas": {
+      "total": 0,
+      "core_content": "none",
+      "representative": "none"
+    },
+    "主播/数字人": {
+      "total": 2,
+      "core_content": "评论涉及对主播声音的反馈及是否为AI数字人。",
+      "representative": "صوتج مزعج"
+    },
+    "游戏": {
+      "total": 41,
+      "core_content": "评论包含游戏账号、游戏相关术语及对游戏内容的讨论。",
+      "representative": "ببجي موبايل"
+    }
+  },
+  "high_frequency_words": {
+    "UC": 143,
+    "dollar": 143,
+    "Visa": 143,
+    "MasterCard": 143,
+    "hello": 38,
+    "hi": 17,
+    "PUBG": 6
+  }
+}
