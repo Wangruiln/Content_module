@@ -6,7 +6,7 @@ import os
 from openai import AzureOpenAI
 import json
 import datetime
-AZURE_API_KEY = "8b435f0816e64bf19712209bb9d8fc16"
+AZURE_API_KEY = ""
 AZURE_ENDPOINT = "https://midas-openai2.openai.azure.com/"
 AZURE_DEPLOYMENT = "gpt-4.1"  # 你的 Azure 部署名称
 AZURE_API_VERSION = "2024-12-01-preview"
