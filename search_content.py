@@ -266,7 +266,7 @@ def call_hunyuan_api(user_content):
         print(f"请求发生错误: {e}")
 def client_post(content_ids):
 
-    url = "http://9.134.51.90:8001/trpc.midas_oversea.data_agent.CrawlerAgentSvr/ListContents"
+    url = ""
     # 请求头
     headers = {
         "Content-Type": "application/json"
